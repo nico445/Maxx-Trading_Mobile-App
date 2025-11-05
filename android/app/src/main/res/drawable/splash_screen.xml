@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Fondo del SplashScreen -->
+    <item android:drawable="@color/ic_launcher_background" />
+
+    <!-- Imagen centrada con escala relativa -->
+    <item>
+        <bitmap
+            android:src="@drawable/icono"
+            android:gravity="center"
+            android:tileMode="disabled"
+            android:scaleType="centerInside" />
+    </item>
+</layer-list>

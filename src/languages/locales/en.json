@@ -1,0 +1,95 @@
+{
+  "General": {
+    "get_into": "Enter",
+    "continue": "Continue",
+    "confirm": "Confirm",
+    "ok": "Understood",
+    "accept": "Accept",
+    "cancel": "Cancel",
+    "go_back": "Go back",
+    "sign_up": "Sign up",
+    "sign_in": "Sign in",
+    "sign_out": "Sign out",
+    "loading": "Loading...",
+    "search": "Search",
+    "chats": "Chats",
+    "profile": "Profile",
+    "notifications": "Notifications",
+    "status": "Status",
+    "desactivate_account": "Desactivate account",
+    "members": "Members",
+    "media": "Media",
+    "link": "Links",
+    "subscribe": "Subscribe",
+    "channel_error": "error to join into channel",
+    "general_error": "An error occurred, please try again later.",
+    "success": "Success",
+    "msj_pin_ok": "Message pinned successfully",
+    "msj_update_error": "Error updating message",
+    "want_delete": "Do you want to delete?",
+    "accion_delete": "This action cannot be undone",
+    "delete": "Delete",
+
+    "pin": "Pin",
+    "edit": "Edit",
+    "select_option": "Select an option",
+    "title_desactivate_account": "Do you want to deactivate your account?",
+    "txt_desactivate_account": "This action will deactivate your account",
+    "sure_delete": "Are you sure you want to delete?",
+
+    "current_reaction": "Your current reaction",
+    "remove_reaction": "Remove reaction",
+    "select_reaction": "Select a reaction",
+
+    "accessible_chats": "Accessible chats",
+    "inaccessible_chats": "Inaccessible chats"
+
+  },
+  "Errors": {
+    "complete_field": "Complete this field.",
+    "blocked_account": {
+      "title": "Blocked Account",
+      "description": "Your account has been blocked due to suspicious activity. Contact support to resolve this issue."
+    },
+    "not_exist_account": {
+      "title": "Account Not Found",
+      "description": "We couldn’t find an account associated with the provided details. Please check the information and try again."
+    }
+  },
+  "Google": {
+    "sign_in": "Sign in with Google",
+    "sign_up": "Sign up with Google"
+  },
+  "Form": {
+    "name": "Name",
+    "email": "Email",
+    "password": "Password",
+    "type_your_email_here": "Type your email here",
+    "type_your_name_here": "Type your name here",
+    "type_a_message": "Write a message..."
+  },
+  "IntroScreen": {
+    "title": "Welcome",
+    "subtitle": "Let's get started",
+    "new_client": "New client?",
+    "create_account": "Create a new account"
+  },
+  "LoginScreen": {
+    "title": "Sign In",
+    "subtitle": "Please sign in to your account",
+    "forgot_password": "Forgot your password?"
+  },
+  "RecoverPasswordScreen": {
+    "title": "Forgot your password?",
+    "subtitle": "Enter your email for the verification process, we will send you a code to your email"
+  },
+  "ConfirmOTPRecoverScreen": {
+    "title": "Verification Code",
+    "subtitle": "A four-digit code should have arrived at the email address you provided."
+  },
+  "RegisterScreen": {
+    "title": "Sign Up",
+    "subtitle": "Please create a new account",
+    "accept_terms_and_conditions": "Accept the terms of use and privacy policy"
+  }
+}

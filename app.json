@@ -1,0 +1,7 @@
+{
+  "name": "MaxxTrading",
+  "displayName": "MaxxTrading",
+  "plugins": [
+    "expo-video"
+  ]
+}

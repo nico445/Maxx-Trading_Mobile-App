@@ -1,0 +1,95 @@
+{
+  "General": {
+    "get_into": "Accedi",
+    "continue": "Continua",
+    "confirm": "Conferma",
+    "ok": "Capito",
+    "accept": "Accetta",
+    "cancel": "Annulla",
+    "go_back": "Torna indietro",
+    "sign_up": "Registrati",
+    "sign_in": "Accedi",
+    "sign_out": "Esci",
+    "loading": "Caricamento",
+    "search": "Cerca",
+    "chats": "Chat",
+    "profile": "Profilo",
+    "notifications": "Notifiche",
+    "status": "Stato",
+    "desactivate_account": "Disattiva account",
+    "members": "Membri",
+    "media": "Media",
+    "link": "Links",
+    "subscribe": "Abbonati",
+    "channel_error": "errore durante l'accesso al canale",
+    "general_error": "Si è verificato un errore, riprova più tardi.",
+    "success": "Successo",
+    "msj_pin_ok": "Messaggio appuntato con successo",
+    "msj_update_error": "Errore nell'aggiornamento del messaggio",
+    "want_delete": "Vuoi eliminare?",
+    "accion_delete": "Questa azione non può essere annullata",
+    "delete": "Elimina",
+
+    "pin": "Fissa",
+    "edit": "Modifica",
+    "select_option": "Seleziona un'opzione",
+    "title_desactivate_account": "Vuoi disattivare il tuo account?",
+    "txt_desactivate_account": "Questa azione disattiverà il tuo account",
+    "sure_delete": "Sei sicuro di voler eliminare?",
+
+    "current_reaction": "La tua reazione attuale",
+    "remove_reaction": "Rimuovi reazione",
+    "select_reaction": "Seleziona una reazione",
+
+    "accessible_chats": "Gruppi personali",
+    "inaccessible_chats": "Scopri nuovi servizi"
+
+  },
+  "Errors": {
+    "complete_field": "Completa questo campo.",
+    "blocked_account": {
+      "title": "Account Bloccato",
+      "description": "Il tuo account è stato bloccato a causa di attività sospette. Contatta il supporto per risolvere il problema."
+    },
+    "not_exist_account": {
+      "title": "Account Non Trovato",
+      "description": "Non abbiamo trovato un account associato ai dati forniti. Verifica le informazioni e riprova."
+    }
+  },
+  "Google": {
+    "sign_in": "Accedi con Google",
+    "sign_up": "Registrati con Google"
+  },
+  "Form": {
+    "name": "Nome",
+    "email": "Email",
+    "password": "Password",
+    "type_your_email_here": "Inserisci qui la tua email",
+    "type_your_name_here": "Inserisci qui il tuo nome",
+    "type_a_message": "Scrivi un messaggio..."
+  },
+  "IntroScreen": {
+    "title": "Benvenuto",
+    "subtitle": "Cominciamo",
+    "new_client": "Nuovo cliente?",
+    "create_account": "Crea un nuovo account"
+  },
+  "LoginScreen": {
+    "title": "Accedi",
+    "subtitle": "Accedi al tuo account",
+    "forgot_password": "Hai dimenticato la password?"
+  },
+  "RecoverPasswordScreen": {
+    "title": "Hai dimenticato la password?",
+    "subtitle": "Inserisci la tua email per il processo di verifica, ti invieremo un codice via email"
+  },
+  "ConfirmOTPRecoverScreen": {
+    "title": "Codice di verifica",
+    "subtitle": "Un codice di quattro cifre dovrebbe essere arrivato all'indirizzo email fornito."
+  },
+  "RegisterScreen": {
+    "title": "Registrati",
+    "subtitle": "Crea un nuovo account",
+    "accept_terms_and_conditions": "Accetta i termini di utilizzo e l'informativa sulla privacy"
+  }
+}
